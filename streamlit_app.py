@@ -42,7 +42,9 @@ def crawl_and_save(api_key: str):
     cwa_url = f"{BASE_CWA_URL}?Authorization={api_key}&downloadType=WEB&format=JSON"
     
     try:
-        response = requests.get(cwa_url, timeout=30)
+        # WARNING: Disabling SSL verification is a security risk.
+        # Only use this if you are sure about the network environment.
+        response = requests.get(cwa_url, timeout=30, verify=False)
         response.raise_for_status()
         data = response.json()
 

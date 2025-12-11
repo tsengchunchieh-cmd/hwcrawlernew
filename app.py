@@ -52,5 +52,4 @@ def main():
     st.info("This application uses data from Taiwan's Central Weather Administration (CWA).")
 
 
-if __name__ == "__main__":
-    main()
+

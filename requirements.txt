@@ -1,4 +1,6 @@
+Flask
+flask-cors
 requests
 streamlit
-Flask
-Flask-Cors
+pandas
+gunicorn

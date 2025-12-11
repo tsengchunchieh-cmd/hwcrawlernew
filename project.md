@@ -49,6 +49,18 @@ To run the original Streamlit application:
 streamlit run app.py
 ```
 
+### Streamlit Data Management App (`streamlit_app.py`)
+
+This Streamlit application provides a user interface to:
+1.  **Crawl Data**: Fetch weather forecast data from the CWA API (F-A0010-001 dataset) using an API key.
+2.  **Save to SQLite**: Store the crawled data into a local SQLite database (`sqliteddata.db`).
+3.  **View History**: Display historical temperature trends for selected locations directly from the SQLite database.
+
+To run this application:
+```sh
+streamlit run streamlit_app.py
+```
+
 ## How the Dynamic Map Works
 
 -   The `server.py` file runs a Flask web server that exposes a `/api/weather` endpoint. This endpoint fetches weather data using the `crawler.py` module.
